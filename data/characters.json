@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Happy Cave",
+    "age": 35,
+    "photo": "https://i1.theportalwiki.net/img/thumb/a/a9/Cave_Johnson_Painting.png/131px-Cave_Johnson_Painting.png"
+  },
+  {
+    "name": "Sad Cave",
+    "age": 78,
+    "photo": "https://www.giantbomb.com/a/uploads/original/5/58235/1771427-cj_old.png"
+  },
+  {
+    "name": "Normal Cave",
+    "age": 42,
+    "photo": "https://i1.theportalwiki.net/img/thumb/e/e9/Cave_Johnson_Painting_3.png/250px-Cave_Johnson_Painting_3.png"
+  }
+]
